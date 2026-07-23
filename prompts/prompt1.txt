@@ -1,0 +1,13 @@
+[What we have]
+1. we have the image of the client.
+2. client gave us the design of the portfolio.
+
+[What to consider]
+1. we will need to make the portfolio exactly as the design.
+2. we will use simple html , css and js to make it good.
+3. we will use the github pages inorder to host the portfolio page.
+4. on link click we go to that page of portfolio.
+
+[What to do]
+1. provide me zip containing all the code.
+2. instructions to deploy on github pages.
